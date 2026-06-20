@@ -253,6 +253,6 @@ Les retours sont les bienvenus :
 
 Diagramme simplifié du pipeline de transformation :
 
-![Flowchart Mbarek Cipher](/release/assets/cipherV3_img1.png)  
+![Flowchart Mbarek Cipher](/release/assets/cipherV3_img.png)  
 
 ---
