@@ -1,0 +1,46 @@
+# 🔐 Cipher outputs
+*.mbk
+*.enc
+*.dec
+
+# 🧪 Logs et debug
+*.log
+*.tmp
+*.cache
+debug.txt
+
+# 📂 Runtime & temporaire global
+tmp/
+cache/
+output/
+
+# 🧪 Lab v2 - données générées
+lab_v2/runtime/
+lab_v2/storage/
+lab_v2/logs/
+lab_v2/report/
+lab_v2/entropy/
+
+# 📊 JSON reports (très lourds)
+*.json
+
+# 📦 Dataset (si présent ailleurs)
+dataset/
+input*.txt
+input*.mbk
+
+# ⚙️ Composer (si futur extension)
+vendor/
+
+# 🖥️ OS
+.DS_Store
+Thumbs.db
+
+# 🐧 Linux / éditeurs
+*.swp
+*.swo
+*~
+
+# 🧪 Tests compilés / outputs divers
+*.out
+*.bin
